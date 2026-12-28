@@ -20,3 +20,5 @@ Thumbs.db
 
 # Ignore images folders in all week directories
 Week*/images/
+
+Week23_Judge/.judge_cache.json
